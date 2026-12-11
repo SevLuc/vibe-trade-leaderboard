@@ -1,8 +1,8 @@
 {
   "name": "luc-sentiment",
   "github": "SevLuc",
-  "return_pct": -28.32,
-  "as_of": "2026-12-10",
+  "return_pct": -28.48,
+  "as_of": "2026-12-11",
   "joined": "2026-10-15",
   "history": [
     {
@@ -156,6 +156,10 @@
     {
       "date": "2026-12-10",
       "return_pct": -28.32
+    },
+    {
+      "date": "2026-12-11",
+      "return_pct": -28.48
     }
   ]
 }
