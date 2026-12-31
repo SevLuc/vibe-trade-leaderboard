@@ -1,7 +1,7 @@
 {
   "name": "luc-theme-concentrated",
   "github": "SevLuc",
-  "return_pct": -29.66,
+  "return_pct": -30.55,
   "as_of": "2026-12-31",
   "joined": "2026-10-15",
   "history": [
@@ -211,7 +211,7 @@
     },
     {
       "date": "2026-12-31",
-      "return_pct": -29.66
+      "return_pct": -30.55
     }
   ]
 }
